@@ -26,33 +26,3 @@ export const experiments = [
 ["P2","Revisão do património com acompanhamento humano","Oferecer revisão após casamento, mudança de país, compra de imóvel ou nascimento de um filho. Cobrar por sessão de acompanhamento humano.","Realizar 10 sessões, com preço baseado nos custos; comparar com a utilização autónoma da plataforma.","Receita por revisão, margem, recomendação e satisfação dos clientes (NPS/CSAT), e novas compras.","Dados sensíveis, âmbito sem aconselhamento jurídico, capacidade operacional","Gerar receita quando surge uma necessidade concreta, sem cobrar uma subscrição contínua.","Farewill telefone; Trustworthy acompanhamento personalizado"],
 ["P3","Simulação da transmissão de informação","Simular a informação que a pessoa de confiança receberia, com dados fictícios. Confirmar o contacto e as permissões; não permitir acesso real durante o teste.","Testar com 5–8 pares; depois disponibilizar a funcionalidade apenas a um grupo controlado.","Percentagem de contas ativadas com pessoa de confiança confirmada; sucesso da simulação.","Rever juridicamente os mecanismos de falecimento ou inatividade, comprovação do evento, contestação e retirada de autorização.","Perceber se a simulação aumenta a confiança e tranquilidade do utilizador, sem prometer transmissão automática.","DGLegacy; Bitwarden; Apple"]
 ];
-
-export const tlog = [
-["T01","leadmagic.competitors-search","ignisvault.com",10,10,null,"200; 26.088 ms","0 concorrentes diretos válidos; resultados de empresas semelhantes demasiado genéricos","Todos excluídos; não usar como lista competitiva"],
-["T02","datalegion.companies.search.natural_language.base","Consumer software companies worldwide for digital estate planning, personal asset inventory, digital legacy, inheritance planning, secure family document vaults and trusted emergency access",18,11,null,"200; 2.110 ms","10 registos completos + Soalma parcial; interface truncada a 20.000 caracteres","6 ofertas corroboradas (Canister, HeriWill, AssetPass, TrustLoKR, Koha = 5 completas; Soalma parcial = 1); restante a acompanhar/exclusão; 7 registos não visíveis"]
-];
-
-export const tdetails = [
-["T01","Escola de Condução Benguiados","ecbenguiados.com","Excluído","Escola de condução; não resolve legado"],
-["T01","Onitdev","onit.pt","Excluído","Serviços tecnológicos genéricos"],
-["T01","Hob","ride-hob.com","Excluído","Mobilidade"],
-["T01","Extreme Algarve","extremealgarve.com","Excluído","Turismo/experiências"],
-["T01","Alegre Portuguesa","alegreportuguesa.com","Excluído","Sem proposta competitiva pertinente"],
-["T01","Webmatica","webmatica.pt","Excluído","Serviços web"],
-["T01","Mashed Potatoes","mpotatoes.com","Excluído","Sem proposta de legado"],
-["T01","Ora Worldwide","orablu.co","Excluído","Sem proposta de legado"],
-["T01","I-View Technologies","ND","Excluído","Aconselhamento não demonstra produto equivalente"],
-["T01","Uniqo Comunicação","uniqo.pt","Excluído","Comunicação"],
-["T02","Heirship Inc","ND","A acompanhar","Treg: San Diego, 2018, 1–10; produto atual não corroborado"],
-["T02","DMK Digital Master Key","dmk.bialecorp.com","A acompanhar","Treg: 11–50; outros campos ND; atividade não corroborada"],
-["T02","Dot Archive","timelessweb3domain.com","Excluído","Treg: Rotterdam, 1–10; arquivo/domínios Web3, baixa afinidade"],
-["T02","Canister","canister.co","Benchmark","Treg: Lisboa, 2025, 1–10; site confirma cápsulas"],
-["T02","HeriWill","heriwill.com","Benchmark","Treg: Paris, 2026, 1–10; site confirma legado cifrado"],
-["T02","Seraph Digital Limited","seraph.digital","A acompanhar","Treg: Londres, 2024, 1–10; existência de oferta atual não corroborada"],
-["T02","AssetPass","assetpass.com","Benchmark","Treg: 2024, 1–10; site confirma administrador fiduciário, IA não validada"],
-["T02","TrustLoKR","trustlokr.com","Benchmark","Treg: 2021, 1–10; site confirma inventário e contactos"],
-["T02","Koha Digital","koha.digital","Benchmark","Treg: Malásia, 2023, 1–10; site confirma serviços"],
-["T02","Digital Drona","digitaldrona.com","Excluído","Agência marketing"],
-["T02","Soalma","soalma.com","Benchmark","Resultado parcial; site confirma oferta e modelo"],
-["T02","7 restantes","ND","Não visíveis","Resposta API truncada na interface; dados indisponíveis"]
-];
